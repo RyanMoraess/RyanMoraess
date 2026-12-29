@@ -1,6 +1,7 @@
 <div align="right">
   <strong>🇺🇸 English</strong> | <a href="README.pt-BR.md">🇧🇷 Português</a>
 </div>
+
 # Hi, I'm Ryan Moraes
 
 **Aspiring Data Engineer** transitioning from 5+ years of operational, logistics, and corporate workflows (ERP, CRM, KPIs, and BI reporting) into **data pipelines, cloud foundations, and applied AI architectures**.
