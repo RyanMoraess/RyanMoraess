@@ -4,16 +4,15 @@
 
 # Hi, I'm Ryan Moraes
 
-**Aspiring Data Engineer** transitioning from 5+ years of operational, logistics, and corporate workflows (ERP, CRM, KPIs, and BI reporting) into **data pipelines, cloud foundations, and applied AI architectures**.
+**Junior Data Engineer (in transition)** with 5+ years of experience across operational routines, logistics, and corporate environments (ERP, CRM, KPIs, and BI Sense), focusing on **reliable pipelines, data quality, modeling, and AWS cloud fundamentals**.
 
-- 🎓 Studying **Análise e Desenvolvimento de Sistemas (ADS)**
+- 🎓 B.S. / Technologist student in **Systems Analysis and Development (ADS)** — UniFil
 - ☁️ **AWS Certified Cloud Practitioner** (Dec 2026)
-- 🛠️ Building **ATKA Core** — a modular portfolio project focused on real SME bottlenecks (manual ingestion, single source of truth, alerts, and grounded RAG)
 
-## Core Stack
-- **Data & Languages:** Python, SQL (PostgreSQL), Data Modeling, ETL/ELT, Excel
-- **Cloud & Infra:** AWS (Cloud Practitioner), Linux/Bash, Docker, Git/GitHub
-- **AI & Retrieval:** Document ingestion, `pgvector`, RAG workflows, agent integrations
+## Stack & Current Focus
+- **Data & Languages:** SQL (PostgreSQL), Python, Data Modeling, ETL/ELT, Excel
+- **Cloud, Version Control & Ops:** AWS (Cloud Practitioner), Git/GitHub, Linux/Bash, Docker
+- **Studying / Lab:** Workflow orchestration, data quality testing, CI/CD for data.
 
 <h3 align="left">Languages & Tools</h3>
 
@@ -41,10 +40,7 @@
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/RyanMoraess/RyanMoraess/output/pacman-contribution-graph.svg">
 </picture>
 
-## Featured Work
-- **ATKA Core** *(in progress)* — Modular architecture covering raw ingestion, relational modeling, operational alerts, and document-grounded retrieval.
-
-## How I Approach Data
-Reliable AI starts with reliable data: idempotent ingestion, clear schemas, observable transformations, and cost/access awareness before adding model complexity.
+## How I Approach Data Engineering
+Reliable data comes before any model: idempotent ingestion, clear schemas, quality checks, lineage, and cost/access awareness.
 
 - [LinkedIn](https://www.linkedin.com/in/ryan-moraes-dados/)
