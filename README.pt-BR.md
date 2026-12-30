@@ -4,16 +4,15 @@
 
 # Olá, eu sou o Ryan Moraes
 
-**Aspirante a Engenheiro de Dados** em transição de mais de 5 anos de experiência em rotinas operacionais, logística e ambiente corporativo (ERP, CRM, KPIs e relatórios de BI) para **pipelines de dados, fundamentos de nuvem e arquiteturas de IA aplicada**.
+**Engenheiro de Dados Júnior (em transição)** com mais de 5 anos de bagagem entre rotinas operacionais, logística e ambiente corporativo (ERP, CRM, KPIs e BI Sense), direcionando o foco para **pipelines confiáveis, qualidade de dados, modelagem e fundamentos de nuvem AWS**.
 
 - 🎓 Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**
 - ☁️ **AWS Certified Cloud Practitioner** (Dez 2026)
-- 🛠️ Construindo o **ATKA Core** — um projeto modular de portfólio focado em gargalos reais de PMEs (ingestão manual, fonte única da verdade, alertas e RAG baseado em documentos)
 
-## Stack Principal
-- **Dados & Linguagens:** Python, SQL (PostgreSQL), Modelagem de Dados, ETL/ELT, Excel
-- **Cloud & Infraestrutura:** AWS (Cloud Practitioner), Linux/Bash, Docker, Git/GitHub
-- **IA & Recuperação de Informação:** Ingestão de documentos, `pgvector`, fluxos RAG e integração de agentes
+## Stack & Foco Atual
+- **Dados & Linguagens:** SQL (PostgreSQL), Python, Modelagem de Dados, ETL/ELT, Excel
+- **Cloud, Versionamento & Operação:** AWS (Cloud Practitioner), Git/GitHub, Linux/Bash, Docker
+- **Em Estudo / Laboratório:** Orquestração de workflows, testes de qualidade de dados, CI/CD para dados
 
 <h3 align="left">Linguagens e Ferramentas</h3>
 
@@ -41,10 +40,7 @@
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/RyanMoraess/RyanMoraess/output/pacman-contribution-graph.svg">
 </picture>
 
-## Projeto em Destaque
-- **ATKA Core** *(em desenvolvimento)* — Arquitetura modular cobrindo ingestão de dados brutos, modelagem relacional, alertas operacionais e busca semântica fundamentada em documentos.
-
 ## Como eu encaro Engenharia de Dados
-IA confiável começa com dados confiáveis: ingestão idempotente, schemas claros, transformações observáveis e controle de custos/acessos antes de adicionar complexidade de modelos.
+Dados confiáveis vêm antes de qualquer modelo: ingestão idempotente, schemas claros, validação de qualidade, rastreabilidade e controle de custos/acessos.
 
 - [LinkedIn](https://www.linkedin.com/in/ryan-moraes-dados/)
